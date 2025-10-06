@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT Monitoring Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="dashboard-card">
+      <header class="dashboard-header">
+        <h1>🌿 IoT Monitoring Dashboard</h1>
+        <div class="status-indicator" id="connectionStatus">
+          <span class="status-dot"></span>
+          <span class="status-text">Connecting...</span>
+        </div>
+      </header>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-icon">🌱</div>
+          <div class="metric-content">
+            <h3>Soil Moisture</h3>
+            <div class="metric-value">
+              <span id="soilValue">--</span><span class="unit">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon">🌡️</div>
+          <div class="metric-content">
+            <h3>Temperature</h3>
+            <div class="metric-value">
+              <span id="tempValue">--</span><span class="unit">°C</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon">💧</div>
+          <div class="metric-content">
+            <h3>Humidity</h3>
+            <div class="metric-value">
+              <span id="humValue">--</span><span class="unit">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon">⚙️</div>
+          <div class="metric-content">
+            <h3>Pump Status</h3>
+            <div class="metric-value">
+              <span id="pumpValue" class="pump-status">--</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls-section">
+        <h2>Pump Controls</h2>
+        <div class="button-group">
+          <button id="pumpOnBtn" class="control-btn btn-on">
+            🟢 Turn Pump ON
+          </button>
+          <button id="pumpOffBtn" class="control-btn btn-off">
+            🔴 Turn Pump OFF
+          </button>
+        </div>
+      </div>
+
+      <footer class="dashboard-footer">
+        <p>Last updated: <span id="lastUpdated">Never</span></p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
